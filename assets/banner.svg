@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Nathan Mannessier, systems, networks and homelab">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#34393e" stroke-opacity=".35"/></pattern>
+    <linearGradient id="fade"><stop offset=".45" stop-color="#101216"/><stop offset="1" stop-color="#101216" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="#101216"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#fade)"/>
+  <g font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif">
+    <text x="64" y="150" fill="#f0f0eb" font-size="60" font-weight="700" letter-spacing="-1.5">Nathan Mannessier<tspan fill="#c5eea6">.</tspan></text>
+    <text x="66" y="200" fill="#a0a4a7" font-size="25">Systems, networks and homelab</text>
+  </g>
+  <g fill="none" stroke="#58724e" stroke-width="2">
+    <path d="M900 150L1010 80M900 150L1010 220M1010 80L1120 150M1010 220L1120 150M1010 80V220"/>
+  </g>
+  <g fill="#171a1e" stroke="#c5eea6" stroke-width="2.5">
+    <circle cx="1010" cy="80" r="13"/><circle cx="1010" cy="220" r="13"/><circle cx="1120" cy="150" r="13"/>
+  </g>
+  <circle cx="900" cy="150" r="18" fill="#c5eea6"/>
+</svg>
