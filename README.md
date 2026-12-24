@@ -1,6 +1,6 @@
 <a href="https://nathan-mannessier.fr"><img src="assets/banner.svg" alt="Nathan Mannessier, systems, networks and homelab" width="100%"></a>
 
-Hi, I'm Nathan, from France. I like understanding how systems work, building infrastructure and writing down what I learn along the way.
+Hi, I'm Nathan, an IT student from France, currently doing a BTS SIO (a two-year degree in IT services). I like understanding how systems work, building infrastructure and writing down what I learn along the way.
 
 ## What I do
 
