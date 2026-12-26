@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="339 days until my birthday">
+  <style>
+    .ring { transform-box: fill-box; transform-origin: center; animation: ping 2.4s ease-out infinite; }
+    .packet { animation: travel 4s ease-in-out infinite; }
+    @keyframes ping { from { transform: scale(1); opacity: .8; } to { transform: scale(3); opacity: 0; } }
+    @keyframes travel { 0% { transform: translateX(0); opacity: 0; } 15%, 80% { opacity: 1; } 100% { transform: translateX(75.5px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ring, .packet { animation: none; } .packet { opacity: 0; } }
+  </style>
+  <rect width="1200" height="260" rx="16" fill="#101216"/>
+  <g font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif"><text x="66" y="125" fill="#a0a4a7" font-size="38"><tspan fill="#c5eea6" font-size="92" font-weight="700" letter-spacing="-2">339</tspan><tspan dx="20">days until my birthday</tspan></text></g>
+  <path d="M70 205H1130" stroke="#34393e" stroke-width="4"/>
+  <path d="M70 205H145.5" stroke="#c5eea6" stroke-width="4"/>
+  <circle cx="70.0" cy="205" r="8" fill="#c5eea6" stroke="#c5eea6" stroke-width="2.5"/><circle cx="158.3" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="246.7" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="335.0" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="423.3" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="511.7" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="600.0" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="688.3" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="776.7" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="865.0" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="953.3" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="1041.7" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/><circle cx="1130.0" cy="205" r="8" fill="#171a1e" stroke="#58724e" stroke-width="2.5"/>
+  <circle class="packet" cx="70" cy="205" r="5" fill="#f0f0eb"/>
+  <circle class="ring" cx="145.5" cy="205" r="12" fill="none" stroke="#ffb78e" stroke-width="2.5"/>
+  <circle cx="145.5" cy="205" r="12" fill="#ffb78e"/>
+</svg>
